@@ -1,11 +1,16 @@
-python-dotenv==1.0.1 
+python-dotenv==1.0.1
+
 langchain==0.2.2
 langchain-community==0.2.3
-langchain-openai==0.1.8 # For embeddings
-unstructured==0.14.4 # Document loading
-chromadb==0.5.0 # Vector storage
-openai==1.109.1 # For embeddings
-tiktoken==0.7.0  # For embeddings 
+langchain-openai==0.1.8
 
-# After installing requirements, install markdown support using:
+unstructured==0.14.4          # Document loading
+chromadb==0.5.0               # Vector storage
+
+openai==1.109.1               # OpenAI client
+tiktoken==0.7.0               # Tokenizer
+
+nltk==3.8.1                   # NLP utilities
+
+# Markdown support (install after requirements.txt)
 # pip install "unstructured[md]"
